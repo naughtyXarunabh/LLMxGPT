@@ -1,0 +1,29 @@
+{
+  "name": "ai-assistant-telegram-bot",
+  "version": "1.0.0",
+  "description": "A comprehensive AI-powered Telegram bot for answering questions across multiple domains",
+  "main": "updated-bot.js",
+  "scripts": {
+    "start": "node updated-bot.js",
+    "dev": "node updated-bot.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "ai",
+    "assistant",
+    "chatbot",
+    "nodejs",
+    "programming",
+    "education"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
